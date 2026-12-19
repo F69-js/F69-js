@@ -7,7 +7,7 @@
     {
         "-4294967295":{
             "name":"F69.js",
-            "description":"An ordinary Minecraft add-on creator and web application programmer (as a hobby).",
+            "description":"An ordinary web application programmer who utilizes both AI and imagination.",
             "languages":["html","css","javascript","json","md","etc"],
             "warning":"name [6] is not 'e'. name [6] is 'r'".
         }
