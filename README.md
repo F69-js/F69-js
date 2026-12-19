@@ -7,7 +7,7 @@
     {
         "-4294967295":{
             "name":"F69.js",
-            "description":"An ordinary web application programmer who utilizes both AI and imagination.",
+            "description":"An ordinary web application programmer who utilizes both AI and imagination.(as a hobby)",
             "languages":["html","css","javascript","json","md","etc"],
             "warning":"name [6] is not 'e'. name [6] is 'r'".
         }
